@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku Game</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="game-container">
+      <h1>Sudoku Game</h1></div>
+    </div>
+    <div class="top-controls">
+      <!-- Difficulty selector: easy, medium, hard -->
+      <label for="difficulty" class="visually-hidden">Difficulty</label>
+      <select id="difficulty" aria-label="Difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <!-- Theme toggle: light / dark -->
+      <button id="theme-toggle" aria-pressed="false">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="timer" class="timer">00:00</div>
+    <div id="sudoku-board"></div>
+    <div class="controls">
+      <button id="new-game">New Game</button>
+      <button id="hint">Hint</button>
+      <button id="check-solution">Check Solution</button>
+      <span id="message"></span>
+    </div>
+  </main>
+  <script src="/static/main.js"></script>
+
+  <!-- Modal: appears when puzzle is solved to get player name -->
+  <div id="name-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Congratulations!</h2>
+      <p>Enter your name to save your score:</p>
+      <input type="text" id="player-name" placeholder="Your name" maxlength="20">
+      <button id="submit-name">Save Score</button>
+      <button id="skip-name">Skip</button>
+    </div>
+  </div>
+
+  <!-- Leaderboard: displays top 10 scores -->
+  <section id="leaderboard-section" class="leaderboard-section">
+    <h2>Top 10 Times</h2>
+    <table id="leaderboard" class="leaderboard">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Name</th>
+          <th>Time</th>
+          <th>Difficulty</th>
+          <th>Hints</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboard-body">
+        <!-- Populated by JavaScript -->
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>
