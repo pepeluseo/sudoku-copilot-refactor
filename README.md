@@ -1,96 +1,114 @@
 # 🧩 Sudoku Game Refactor with GitHub Copilot
 
-A modern refactor of a legacy Flask Sudoku application using **GitHub Copilot** to improve architecture, gameplay features, responsiveness, and maintainability.
+A modern refactor of a legacy Flask Sudoku application using **GitHub Copilot** to improve code structure, gameplay features, visual accessibility, responsiveness, and maintainability.
 
-This project transforms a simple Sudoku game into a complete modern web application with:
-
-✅ Difficulty levels  
-✅ Hint system  
-✅ Timer  
-✅ Top 10 leaderboard  
-✅ Dark mode  
-✅ Responsive design  
-✅ Unique solution validation  
-✅ Real-time answer checking  
-✅ Modular architecture  
-✅ Flask backend + Vanilla JavaScript frontend  
+This project transforms a simple legacy Sudoku game into a complete interactive web application with a Flask backend, a Vanilla JavaScript frontend, a responsive interface, dark mode support, Sudoku validation, hints, timer, persistent leaderboard, and clear evidence of responsible GitHub Copilot usage.
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
-The goal of this project was to refactor a legacy Sudoku Flask application into a more scalable and professional implementation using GitHub Copilot as an AI-assisted development tool.
+The goal of this project was to refactor a legacy Python/Flask Sudoku application into a cleaner, more maintainable, and more feature-rich web application.
 
-The project focused on:
+The final application includes:
 
-- Refactoring legacy code into reusable modules
-- Improving maintainability and readability
-- Adding advanced gameplay features
-- Implementing responsive UI improvements
-- Using GitHub Copilot responsibly
-- Testing and debugging generated code
-- Creating a polished user experience
-
----
-
-# ✨ Features
-
-# 🎮 Core Gameplay
-
-- Sudoku puzzle generation
-- Unique solution validation
-- Easy / Medium / Hard difficulty levels
-- Hint system with locked hinted cells
-- Real-time invalid move highlighting
-- Check solution validation
-- Automatic completion detection
-- Congratulatory completion message
+- A working Sudoku board built with Python Flask.
+- Easy, Medium, and Hard difficulty levels.
+- Sudoku puzzle generation with unique solution validation.
+- Prefilled cells that are locked and cannot be edited.
+- Immediate visual feedback for incorrect entries.
+- A completion message when the puzzle is solved correctly.
+- A hint system that fills one correct cell and locks it.
+- A timer that tracks the player completion time.
+- A Top 10 leaderboard stored in browser `localStorage`.
+- Player name, completion time, difficulty level, and hints-used tracking.
+- Dark mode and light mode support.
+- Responsive layout for desktop and mobile devices.
+- Alternating colors for the 3×3 Sudoku regions.
+- A testing framework using `pytest`.
+- Screenshots documenting GitHub Copilot usage and final app behavior.
 
 ---
 
-# 🎨 User Interface
+## ✅ Main Features
 
-- Responsive desktop and mobile layout
-- Dark mode support
-- Alternating 3×3 Sudoku square colors
-- Modern button styling
-- Improved typography and spacing
-- Centered responsive layout
-- Styled Top 10 leaderboard
+### 🎮 Core Gameplay
+
+- Sudoku puzzle generation.
+- Easy / Medium / Hard difficulty selector.
+- Locked prefilled cells.
+- Check Solution button.
+- Invalid move highlighting.
+- Hint button that fills one correct empty cell.
+- Hinted cells become locked/read-only.
+- Automatic completion detection.
+- Congratulatory completion message.
+
+### 🧠 Sudoku Logic
+
+- Modular Sudoku architecture.
+- Solver logic separated from Flask routes.
+- Puzzle generator separated into reusable modules.
+- Unique solution validation using a solution-counting approach.
+- Puzzles with multiple solutions are rejected.
+
+### 🎨 User Interface
+
+- Clean responsive layout.
+- Light mode and dark mode.
+- Improved text contrast in both themes.
+- Readable buttons and controls.
+- Centered Sudoku board.
+- Alternating 3×3 Sudoku square colors.
+- Strong 3×3 separators.
+- Mobile-friendly sizing.
+
+### 🏆 Leaderboard
+
+- Top 10 fastest completion times.
+- Scores saved in browser `localStorage`.
+- Data persists after refreshing the browser.
+- Stores:
+  - Player name
+  - Completion time
+  - Difficulty level
+  - Hints used
+- Scores are sorted by completion time.
+- Only the 10 best scores are kept.
+
+### 🧪 Testing
+
+- `pytest` testing framework.
+- Initial tests were created before major refactoring.
+- Tests verify the Flask app loads successfully.
+- Testing evidence is included in the screenshots folder.
 
 ---
 
-# 🏆 Advanced Features
+## 🧠 GitHub Copilot Usage
 
-- Real-time timer
-- Top 10 leaderboard
-- LocalStorage persistence
-- Player name tracking
-- Difficulty tracking
-- Hint usage tracking
+GitHub Copilot was used throughout the project as an AI-assisted development tool.
 
----
+Copilot helped with:
 
-# 🧠 GitHub Copilot Usage
+- Setting up the testing framework.
+- Refactoring legacy code into a modular architecture.
+- Creating Sudoku generator, solver, and validator modules.
+- Implementing unique solution validation.
+- Adding difficulty levels.
+- Adding the hint system.
+- Implementing timer behavior.
+- Building the Top 10 leaderboard.
+- Explaining `localStorage` persistence.
+- Styling the Sudoku 3×3 regions with alternating colors.
+- Improving light mode and dark mode readability.
+- Debugging JavaScript and CSS issues.
 
-GitHub Copilot was used throughout the project to assist with:
-
-- Refactoring legacy Flask code
-- Building modular Sudoku architecture
-- Creating Sudoku solving logic
-- Implementing puzzle validation
-- Adding responsive CSS improvements
-- Building dark mode support
-- Implementing leaderboard persistence
-- Adding timer functionality
-- Creating testing setup
-- Debugging JavaScript and Flask issues
-
-All Copilot suggestions were reviewed, tested, and corrected when necessary to ensure correctness and maintainability.
+Copilot suggestions were reviewed, tested, corrected, and rejected when necessary. This project demonstrates responsible AI-assisted development rather than blindly accepting generated code.
 
 ---
 
-# 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Flask
@@ -98,11 +116,13 @@ All Copilot suggestions were reviewed, tested, and corrected when necessary to e
 - CSS3
 - Vanilla JavaScript
 - Pytest
+- Git
+- GitHub
 - GitHub Copilot
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```txt
 starter/
@@ -130,53 +150,59 @@ starter/
 │
 ├── Screenshots/
 │   ├── Congratulations.png
+│   ├── copilot_3x3_square_styling.png
 │   ├── copilot_hint_system.png
 │   ├── copilot_leaderboard.png
-│   ├── copilot_refactor_architecture.png 
+│   ├── copilot_refactor_architecture.png
 │   ├── Copilot_Sudoku_difficulty.png
-│   ├── copilot_testing_framework.png 
+│   ├── copilot_testing_framework.png
+│   ├── copilot_top10_localstorage.png
 │   ├── copilot_unique_solution.png
 │   ├── difficulty_selector.png
-│   ├── Explain_how_count_solutions_function_works.png  
+│   ├── Explain_how_count_solutions_function_works.png
+│   ├── final_3x3_alternating_regions_dark.png
+│   ├── final_3x3_alternating_regions_light.png
+│   ├── final_dark_mode_readable.png
+│   ├── final_light_mode_readable.png
 │   ├── hint_feature.png
 │   ├── initial_tests.png
-│   ├── Solved_ok.png 
+│   ├── Solved_ok.png
 │   ├── timer_feature.png
-
-
 ```
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Installation
 
-# 1️⃣ Clone Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/github-copilot-python.git
+git clone https://github.com/pepeluseo/sudoku-copilot-refactor.git
 ```
 
----
+### 2. Navigate to the Project Folder
 
-# 2️⃣ Create Virtual Environment
+```bash
+cd sudoku-copilot-refactor/starter
+```
 
-## Windows
+### 3. Create a Virtual Environment
+
+#### Windows
 
 ```bash
 py -m venv .venv
-.venv\Scripts\activate
+.venv\Scriptsctivate
 ```
 
-## Mac/Linux
+#### macOS / Linux
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
----
-
-# 3️⃣ Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -184,13 +210,13 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ Run the Application
+## ▶️ Run the Application
 
 ```bash
 python app.py
 ```
 
-Open in browser:
+Then open the app in your browser:
 
 ```txt
 http://127.0.0.1:5000
@@ -198,7 +224,7 @@ http://127.0.0.1:5000
 
 ---
 
-# ✅ Run Tests
+## ✅ Run Tests
 
 ```bash
 pytest
@@ -206,155 +232,205 @@ pytest
 
 ---
 
-# 📸 Screenshots
+# 📸 Screenshots and Evidence
 
-# ✅ Initial Testing Framework
+## ✅ Testing Framework
 
-![Initial Tests](/screenshot/initial_tests.png)
+### Initial Tests Passing
 
----
+![Initial Tests](Screenshots/initial_tests.png)
 
-# 🤖 Copilot Testing Framework
+### Copilot Testing Framework Evidence
 
-![Copilot Testing](/screenshot/copilot_testing_framework.png)
-
----
-
-# 🏗️ Refactor Architecture
-
-![Architecture Refactor](/screenshot/copilot_refactor_architecture.png)
+![Copilot Testing Framework](Screenshots/copilot_testing_framework.png)
 
 ---
 
-# 🎚️ Difficulty Selector
+## 🏗️ Architecture Refactor
 
-![Difficulty Selector](/screenshot/difficulty_selector.png)
+### Copilot Refactor Architecture Evidence
 
----
-
-# 🤖 Copilot Difficulty Implementation
-
-![Copilot Difficulty](/screenshot/Copilot_Sudoku_difficulty.png)
+![Copilot Refactor Architecture](Screenshots/copilot_refactor_architecture.png)
 
 ---
 
-# 🔒 Unique Solution Validation
+## 🎚️ Difficulty Levels
 
-![Unique Solution](/screenshot/copilot_unique_solution.png)
+### Difficulty Selector in the App
 
----
+![Difficulty Selector](Screenshots/difficulty_selector.png)
 
-# 🧠 Solver Logic Explanation
+### Copilot Difficulty Implementation Evidence
 
-![Solver Explanation](/screenshot/Explain_how_count_solutions_function_works.png)
-
----
-
-# 💡 Hint Feature
-
-![Hint Feature](/screenshot/hint_feature.png)
+![Copilot Sudoku Difficulty](Screenshots/Copilot_Sudoku_difficulty.png)
 
 ---
 
-# 🤖 Copilot Hint System
+## 🔒 Unique Solution Validation
 
-![Copilot Hint](/screenshot/copilot_hint_system.png)
+### Copilot Unique Solution Evidence
 
----
+![Copilot Unique Solution](Screenshots/copilot_unique_solution.png)
 
-# ⏱️ Timer Feature
+### Solver Logic Explanation
 
-![Timer Feature](/screenshot/timer_feature.png)
-
----
-
-# 🏆 Leaderboard Feature
-
-![Leaderboard](/screenshot/copilot_leaderboard.png)
+![Solver Logic Explanation](Screenshots/Explain_how_count_solutions_function_works.png)
 
 ---
 
-# ✅ Puzzle Solved Successfully
+## 💡 Hint System
 
-![Solved Puzzle](/screenshot/Solved_ok.png)
+### Hint Feature in the App
 
----
+![Hint Feature](Screenshots/hint_feature.png)
 
-# 🎉 Congratulations Message
+### Copilot Hint System Evidence
 
-![Congratulations](/screenshot/Congratulations.png)
-
----
-
-# 🧪 Testing & Debugging
-
-Pytest was used to validate the Flask application.
-
-During development:
-
-- Copilot-generated code was evaluated critically
-- Incorrect suggestions were manually corrected
-- JavaScript rendering bugs were debugged using browser DevTools
-- Flask routes and frontend interactions were tested iteratively
-
-This project demonstrates responsible AI-assisted software development.
+![Copilot Hint System](Screenshots/copilot_hint_system.png)
 
 ---
 
-# 📱 Responsive Design
+## ⏱️ Timer Feature
 
-The application was designed to work across:
-
-✅ Desktop  
-✅ Tablet  
-✅ Mobile devices  
-
-Responsive improvements include:
-
-- Flexible layouts
-- Responsive Sudoku board
-- Mobile-friendly controls
-- Improved spacing
-- Dark mode readability improvements
+![Timer Feature](Screenshots/timer_feature.png)
 
 ---
 
-# 🌙 Dark Mode
+## 🏆 Leaderboard and LocalStorage
 
-The application supports a full dark mode implementation using CSS variables.
+### Copilot Leaderboard Evidence
 
-Features include:
+![Copilot Leaderboard](Screenshots/copilot_leaderboard.png)
 
-- Persistent theme selection
-- Accessible contrast improvements
-- Readable typography
-- Dark mode leaderboard styling
-- Responsive dark mode UI
+### Copilot Top 10 LocalStorage Evidence
+
+![Copilot Top 10 LocalStorage](Screenshots/copilot_top10_localstorage.png)
 
 ---
 
-# 🚀 Future Improvements
+## 🎨 Reviewer Fixes: 3×3 Region Styling and Readability
+
+The reviewer feedback identified two visual issues:
+
+1. The 3×3 Sudoku regions did not clearly alternate colors.
+2. Some text was difficult to read in dark mode.
+
+The following screenshots document the corrected final UI.
+
+### Final 3×3 Alternating Regions — Light Mode
+
+![Final 3x3 Alternating Regions Light](Screenshots/final_3x3_alternating_regions_light.png)
+
+### Final 3×3 Alternating Regions — Dark Mode
+
+![Final 3x3 Alternating Regions Dark](Screenshots/final_3x3_alternating_regions_dark.png)
+
+### Final Light Mode Readability
+
+![Final Light Mode Readability](Screenshots/final_light_mode_readable.png)
+
+### Final Dark Mode Readability
+
+![Final Dark Mode Readability](Screenshots/final_dark_mode_readable.png)
+
+### Copilot 3×3 Square Styling Evidence
+
+![Copilot 3x3 Square Styling](Screenshots/copilot_3x3_square_styling.png)
+
+---
+
+## ✅ Completion Flow
+
+### Puzzle Solved Successfully
+
+![Solved Puzzle](Screenshots/Solved_ok.png)
+
+### Congratulations Message
+
+![Congratulations Message](Screenshots/Congratulations.png)
+
+---
+
+## 🧪 Testing and Debugging Notes
+
+During development, several issues were identified and corrected:
+
+- Copilot-generated test imports initially needed adjustment.
+- JavaScript variable redeclaration issues were debugged using browser DevTools.
+- Dark mode contrast was improved after review feedback.
+- The theme toggle button was updated to remain readable in both light and dark modes.
+- The 3×3 Sudoku regions were updated to alternate colors clearly.
+- Additional screenshots were added to document missing Copilot milestones.
+
+---
+
+## 📱 Responsive Design
+
+The interface was tested and improved to support:
+
+- Desktop screens.
+- Smaller browser windows.
+- Mobile-friendly layouts.
+- Flexible Sudoku board sizing.
+- Readable controls and text in both themes.
+
+---
+
+## 🌙 Dark Mode and Accessibility Improvements
+
+Dark mode was improved to ensure:
+
+- The title remains readable.
+- The Light Mode button text is visible.
+- Buttons have sufficient contrast.
+- Sudoku numbers remain readable.
+- Leaderboard and controls remain visible.
+- 3×3 region styling remains distinguishable.
+
+---
+
+## 🧾 Rubric Alignment
+
+| Requirement | Evidence |
+|---|---|
+| Instruction file exists | `instruction.md` |
+| Testing framework setup | `initial_tests.png`, `copilot_testing_framework.png` |
+| Unique solution validation | `copilot_unique_solution.png`, solver implementation |
+| Top 10 stored in localStorage | `copilot_top10_localstorage.png`, leaderboard implementation |
+| 3×3 squares alternate color | `final_3x3_alternating_regions_light.png`, `final_3x3_alternating_regions_dark.png` |
+| Dark mode readability | `final_dark_mode_readable.png` |
+| Light mode readability | `final_light_mode_readable.png` |
+| Difficulty levels | `difficulty_selector.png`, `Copilot_Sudoku_difficulty.png` |
+| Hint system | `hint_feature.png`, `copilot_hint_system.png` |
+| Timer | `timer_feature.png` |
+| Completion message | `Solved_ok.png`, `Congratulations.png` |
+
+---
+
+## 🚀 Future Improvements
 
 Potential future enhancements include:
 
-- Sudoku note mode
-- Animated Sudoku solver visualization
-- WCAG accessibility improvements
-- Sudoku statistics dashboard
-- Multiplayer support
-- Sound effects and animations
+- Note mode for candidate numbers.
+- Animated Sudoku solver visualization.
+- WCAG 2.1 AA accessibility review.
+- Statistics dashboard.
+- More advanced puzzle generation difficulty tuning.
+- Improved mobile-first layout refinements.
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Jose Luis Lazaro Contreras**
 
 ---
 
-# 🙏 Acknowledgements
+## 🙏 Acknowledgements
 
 - Udacity
 - GitHub Copilot
 - Flask Documentation
 - Pytest Documentation
+- MDN Web Docs
+- web.dev Responsive Design References
